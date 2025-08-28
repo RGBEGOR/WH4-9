@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Реформация в Европе: формирование ценностей нового времени</title>
+    <link rel="shortcut icon" href="img/ico.png" type="images/png">
+    <style>
+        :root{
+          --bg: #0f1b2b;        /* фон страницы */
+          --card: #13243a;      /* фон карточек/контейнера */
+          --text: #eaf0f8;      /* основной текст */
+          --muted: #b7c3d6;     /* подписи/вторичный текст */
+          --gold: #d4af37;      /* акцент */
+          --shadow: 0 8px 22px rgba(0,0,0,.35);
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url('./img/BG.png') no-repeat center/cover fixed; /* как в первом шаблоне */
+            background-color: var(--bg);
+            color: var(--text);
+        }
+
+        header {
+            background-color: var(--bg);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 1px solid rgba(212,175,55,.35); /* лёгкий золотой акцент */
+        }
+
+        .btn{
+            padding: 10px 14px;
+            background-color: transparent;
+            border-radius: 6px;
+            border: 1px solid var(--gold);
+            color: var(--text);
+            cursor: pointer;
+            transition: .2s ease;
+            margin-left: 30px;
+        }
+        .btn:hover{ background: rgba(212,175,55,.1); transform: translateY(-1px); }
+
+        .word{ color: var(--gold); text-decoration: none; }
+        .tube{ width: 100%; }
+
+        header img {
+            width: 65px;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        header h1 {
+            display: inline-block;
+            font-size: 24px;
+            margin: 0;
+        }
+
+        .videos{ width: 100%; border-radius: 5px; }
+
+        .container {
+            padding: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--card);
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            animation: slideIn 1s ease-in-out;
+        }
+
+        p{ font-size: 18px; color: var(--text); }
+
+        h2 {
+            color: #fff;
+            margin-top: 20px;
+            font-size: 25px;
+            position: relative;
+        }
+        /* тонкая золотая полоса под h2 — как в первом шаблоне */
+        h2::after{
+            content:"";
+            display:block;
+            height:3px;
+            width:84px;
+            margin-top:8px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            border-radius:999px;
+        }
+
+        ul { margin-left: 20px; font-size: 18px; color: var(--text); }
+        ul li { margin-bottom: 10px; }
+
+        .image-container { text-align: center; margin: 20px 0; }
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 6px 16px rgba(0,0,0,.35);
+        }
+        .image-container img:hover { transform: scale(1.04); box-shadow: 0 14px 28px rgba(0, 0, 0, 0.45); }
+        .image-container .caption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+
+        .fade-in { animation: fadeIn 2s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes slideIn { from { transform: translateY(50px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: var(--bg);
+            color: #fff;
+            margin-top: 20px;
+            border-top: 1px solid rgba(212,175,55,.35);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="./img/LOGO.png" alt="Логотип" title="Логотип">
+        <h1>1.5. Реформация в Европе: формирование ценностей нового времени</h1>
+        
+    </header>
+
+    <div class="container">
+<section>
+  <h2>Общество Европы накануне Реформации</h2>
+  <p>К концу Средних веков усилилась критика католической церкви. Богослужения проходили на латыни, недоступной для простого народа. Люди не могли читать Библию. Церковь собирала налоги, продавала индульгенции — прощение грехов за деньги. Богатство и роскошь духовенства вызывали возмущение.</p>
+  <p>Церковь вмешивалась в дела государств, что не устраивало правителей. Назрела необходимость в реформе религии и возвращении к искренней вере.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K1.png" alt="Критика католической церкви" title="Недовольство духовенством">
+    <div class="caption">Папа Римский терял авторитет на фоне духовного кризиса</div>
+  </div>
+</section>
+
+<section>
+  <h2>Начало Реформации</h2>
+  <p>Реформация началась в 1517 году, когда профессор Мартин Лютер из Виттенберга опубликовал <strong>«95 тезисов»</strong> против продажи индульгенций. Его идеи быстро распространились по Германии, вызвав волну поддержки. Церковь потребовала отречения, но Лютер отказался. Его последователи стали называться <strong>лютеранами</strong>.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K2.png" alt="Мартин Лютер" title="Мартин Лютер и 95 тезисов">
+    <div class="caption">Мартин Лютер положил начало Реформации</div>
+  </div>
+</section>
+
+<section>
+  <h2>Крестьянская война (1524–1526)</h2>
+  <p>Ухудшение жизни, рост налогов и лишение общинных земель вызвали восстание крестьян в Германии. Под руководством Томаса Мюнцера вспыхнула <strong>«Великая крестьянская война»</strong>. Она была подавлена, Мюнцер казнён, но протест усилился. Противники отмены Реформации стали называть сторонников Лютера <strong>протестантами</strong>.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K3.png" alt="Крестьянская война" title="Великая крестьянская война">
+    <div class="caption">Реформация вдохновила народ на борьбу за справедливость</div>
+  </div>
+</section>
+
+<section>
+  <h2>Распространение протестантизма и калвинизм</h2>
+  <p>Реформация распространилась по всей Европе. Во Франции, Швейцарии и Нидерландах появлялись новые направления. <strong>Жан Кальвин</strong> в Женеве создал учение, где труд и богатство считались признаками избранности. Его лозунг — «Молись и трудись» — понравился буржуазии.</p>
+  <p>Протестантизм положил конец власти Папы в ряде стран, привёл к созданию <strong>национальных церквей</strong> и усилил <strong>королевскую власть</strong>. Повысилась грамотность, так как людям было важно читать Библию самостоятельно.</p>
+</section>
+
+<section>
+  <h2>Контрреформация: ответ католической церкви</h2>
+  <p>В 1540 году Папа основал орден иезуитов во главе с <strong>Игнатием Лойолой</strong>, чтобы вернуть людей в церковь. Началась <strong>Контрреформация</strong> — преследование протестантов, запрет книг, деятельность инквизиции. В Италии, Испании и Франции католики сжигали инакомыслящих.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K4.png" alt="Иезуиты" title="Иезуитский орден">
+    <div class="caption">Иезуиты боролись с Реформацией методами проповеди и террора</div>
+  </div>
+</section>
+
+<section>
+  <h2>Нидерландская революция</h2>
+  <p>В XVI веке Нидерланды находились под властью Испании. Высокие налоги и гонения протестантов вызвали восстание. В 1572 году город Бриль захвачен повстанцами во главе с <strong>Виллемом Оранским</strong>. В 1579 году образован <strong>Союз Утрехта</strong>, и в 1581 году провозглашена независимость от Испании.</p>
+  <p>В 1609 году Испания признала независимость <strong>Голландской Республики</strong> — первой буржуазной страны Европы.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K5.png" alt="Нидерландская революция" title="Революция в Нидерландах">
+    <div class="caption">Голландия — первая республика буржуазного типа в Европе</div>
+  </div>
+</section>
+
+<section>
+  <h2>Итоги Реформации</h2>
+  <ul>
+    <li>🔸 Ослабление власти католической церкви</li>
+    <li>🔸 Появление протестантизма и множества новых течений</li>
+    <li>🔸 Создание национальных церквей</li>
+    <li>🔸 Повышение роли светской власти</li>
+    <li>🔸 Рост индивидуализма, грамотности и личной ответственности</li>
+    <li>🔸 Ускорение перехода к капитализму и формирование буржуазных ценностей</li>
+  </ul>
+</section>
+
+
+
+
+
+    </div>
+
+    <footer>
+        &copy; 2025–2026 Блочный проект GPT/Leader — Реформация в Европе: формирование ценностей нового времени
+    </footer>
+</body>
+</html>
+
+
